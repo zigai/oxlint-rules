@@ -67,6 +67,15 @@ lock:
 lockcheck:
     npm ci --dry-run --ignore-scripts
 
+# Update dependencies to their newest versions
+update:
+    npx npm-check-updates@23.1.1 -u --reject @types/node
+    npm install
+
+# Run the tests on the oldest supported Node
+test-floor: build
+    npm exec --allow-scripts=node --package=node@22.12.0 -- vitest run
+
 # Install repository dependencies
 setup:
     @npm ci
