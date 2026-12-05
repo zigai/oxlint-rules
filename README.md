@@ -1,6 +1,6 @@
 # Oxlint Rules
 
-[![tests](https://img.shields.io/github/actions/workflow/status/zigai/oxlint-rules/ci.yml?branch=main&label=tests&labelColor=30363d)](https://github.com/zigai/oxlint-rules/actions/workflows/ci.yml)
+[![tests](https://img.shields.io/github/actions/workflow/status/zigai/oxlint-rules/ci.yml?branch=master&label=tests&labelColor=30363d)](https://github.com/zigai/oxlint-rules/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/oxlint-rules?label=npm&color=blue&logo=npm&labelColor=30363d)](https://www.npmjs.com/package/oxlint-rules)
 [![downloads](https://img.shields.io/npm/dm/oxlint-rules?label=downloads&color=blue&labelColor=30363d)](https://www.npmjs.com/package/oxlint-rules)
 [![license](https://img.shields.io/github/license/zigai/oxlint-rules?label=license&labelColor=30363d)](LICENSE)
